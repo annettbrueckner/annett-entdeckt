@@ -1,0 +1,10 @@
+---
+layout: default
+---
+{% assign parts = content | split: '<hr />' %}
+<section class="sea">
+  <img src="{{ page.hero | relative_url }}" fetchpriority="high" alt="{{ page.hero_alt | escape }}">
+  <div>{{ parts[0] }}</div>
+</section>
+<nav class="chapters" aria-label="Reisekapitel">{{ parts[1] }}</nav>
+{{ parts[2] | replace: '<img ', '<img loading="lazy" ' }}

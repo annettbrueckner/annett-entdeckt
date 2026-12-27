@@ -1,0 +1,45 @@
+---
+layout: default
+---
+{% assign parts = content | split: '<hr />' %}
+{% assign ueber = parts[2] | split: '</p>' %}
+{% assign reisen = site.pages | where: 'layout', 'trip' | sort: 'nummer' | reverse %}
+<section class="intro">
+  <img src="{{ '/assets/startseite/hero-annett-mit-helm.jpg' | relative_url }}" srcset="{{ '/assets/startseite/hero-annett-mit-helm-960.jpg' | relative_url }} 960w, {{ '/assets/startseite/hero-annett-mit-helm.jpg' | relative_url }} 1680w" sizes="(max-width: 800px) 135vw, 100vw" width="1680" height="946" fetchpriority="high" alt="Annett mit Helm und Rucksack in den Bergen von São Vicente">
+  <div>{{ parts[0] }}</div>
+</section>
+<section id="reisen" aria-labelledby="reisen-titel">
+  <div class="section-head">{{ parts[1] }}</div>
+  <div class="trips"{% if reisen.size > 1 %} data-carousel role="region" aria-label="Reisen zum Durchblättern" tabindex="0"{% endif %}>
+    <ul role="list">
+      {% for reise in reisen %}
+      <li class="trip-card">
+        <a href="{{ reise.url | relative_url }}"><img loading="lazy" src="{{ reise.karte | relative_url }}"{% if reise.karte_klein %} srcset="{{ reise.karte_klein | relative_url }} 840w, {{ reise.karte | relative_url }} 1680w" sizes="(min-width: 720px) 42vw, 88vw"{% endif %} alt="{{ reise.karte_alt | escape }}"></a>
+        <div class="section-text">
+          <p class="meta">Reise {{ reise.nummer }} {% if reise.zeitraum %}· {{ reise.zeitraum }}{% endif %}</p>
+          <h3>{{ reise.reiseziel }}</h3>
+          <p>{{ reise.teaser }}</p>
+          <p><a href="{{ reise.url | relative_url }}">Reisetagebuch lesen<span class="visually-hidden">: {{ reise.reiseziel }}</span> →</a></p>
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+  {% if reisen.size > 1 %}
+  <div class="carousel-controls" hidden>
+    <button type="button" data-step="-1" aria-label="Vorherige Reise">←</button>
+    <p aria-live="polite"><span class="visually-hidden">Karte </span><span data-position>1</span> von {{ reisen.size }}</p>
+    <button type="button" data-step="1" aria-label="Nächste Reise">→</button>
+  </div>
+  <script defer src="{{ '/assets/karussell.js' | relative_url }}"></script>
+  {% endif %}
+</section>
+<section id="ueber" class="split" aria-labelledby="ueber-titel">
+  <div class="section-head">{{ ueber[0] }}</p></div>
+  <img loading="lazy" src="{{ '/assets/startseite/ueber-mich-selfie-am-strand.jpg' | relative_url }}" srcset="{{ '/assets/startseite/ueber-mich-selfie-am-strand-700.jpg' | relative_url }} 700w, {{ '/assets/startseite/ueber-mich-selfie-am-strand.jpg' | relative_url }} 1400w" sizes="(min-width: 720px) 42vw, 88vw" width="1400" height="1050" alt="Stephan und ich am Meer auf São Vicente">
+  <div class="section-text">{{ parts[2] | remove_first: ueber[0] | remove_first: '</p>' }}</div>
+</section>
+<section id="kontakt" aria-labelledby="kontakt-titel">
+  <img src="{{ '/assets/gemeinsam/logo-zeichen-gold.svg' | relative_url }}" width="512" height="512" alt="">
+  <div>{{ parts[3] }}</div>
+</section>

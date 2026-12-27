@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{{ page.title | escape }} · Annett entdeckt</title>
+  <meta name="description" content="{{ page.description | escape }}">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#011d1e">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Annett entdeckt">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:title" content="{{ page.title | escape }}">
+  <meta property="og:description" content="{{ page.description | escape }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:image" content="{{ '/assets/startseite/reisen-bucht-sao-vicente.jpg' | absolute_url }}">
+  <link rel="icon" type="image/png" sizes="16x16" href="{{ '/assets/gemeinsam/favicon-16.png' | relative_url }}">
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/gemeinsam/favicon-32.png' | relative_url }}">
+  <link rel="icon" type="image/png" sizes="48x48" href="{{ '/assets/gemeinsam/favicon-48.png' | relative_url }}">
+  <link rel="icon" type="image/svg+xml" sizes="any" href="{{ '/assets/gemeinsam/favicon.svg' | relative_url }}">
+  <link rel="apple-touch-icon" href="{{ '/assets/gemeinsam/app-symbol-180.png' | relative_url }}">
+  <link rel="manifest" href="{{ '/assets/gemeinsam/site.webmanifest' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  <script defer src="{{ '/assets/menu.js' | relative_url }}"></script>
+</head>
+<body class="{{ page.key }}" id="start">
+<a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+<header>
+  <a class="logo" href="{{ '/' | relative_url }}#start" aria-label="Annett entdeckt – Start"><img src="{{ '/assets/gemeinsam/logo-quer-dunkel.svg' | relative_url }}" width="1872" height="512" alt=""></a>
+  <nav class="wide-nav" aria-label="Hauptnavigation">
+    <a href="{{ '/' | relative_url }}#start">Start</a>
+    <a href="{{ '/' | relative_url }}#reisen">Reisen</a>
+    <a href="{{ '/' | relative_url }}#ueber">Über mich</a>
+    <a href="{{ '/' | relative_url }}#kontakt">Kontakt</a>
+  </nav>
+  <details>
+    <summary><img src="{{ '/assets/gemeinsam/logo-zeichen-dunkel.svg' | relative_url }}" width="512" height="512" alt="">Menü</summary>
+    <nav aria-label="Hauptmenü">
+      <a href="{{ '/' | relative_url }}#start">Start</a>
+      <a href="{{ '/' | relative_url }}#reisen">Reisen</a>
+      <a href="{{ '/' | relative_url }}#ueber">Über mich</a>
+      <a href="{{ '/' | relative_url }}#kontakt">Kontakt</a>
+      <a href="{{ '/impressum.html' | relative_url }}">Impressum</a>
+      <a href="{{ '/datenschutz.html' | relative_url }}">Datenschutz</a>
+    </nav>
+  </details>
+</header>
+<main id="inhalt">
+{{ content }}
+</main>
+<footer>
+  <a href="#start" aria-label="Annett entdeckt – zum Seitenanfang"><img src="{{ '/assets/gemeinsam/logo-hoch-dunkel.svg' | relative_url }}" width="850" height="680" alt=""></a>
+  <a href="{{ '/impressum.html' | relative_url }}">Impressum</a>
+  <a href="{{ '/datenschutz.html' | relative_url }}">Datenschutz</a>
+  <a href="#start">Nach oben ↑</a>
+</footer>
+</body>
+</html>
