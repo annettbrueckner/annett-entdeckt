@@ -1,0 +1,11 @@
+title: Annett entdeckt
+url: https://annettentdeckt.de
+# baseurl absichtlich nicht setzen: GitHub Pages ergänzt sie im Testlauf unter
+# annettbrueckner.github.io/<repo> selbst, auf der eigenen Domain ist sie leer.
+markdown: kramdown
+kramdown:
+  input: Kramdown
+# Erzeugt sitemap.xml und robots.txt, von GitHub Pages unterstützt
+plugins:
+  - jekyll-sitemap
+exclude: [Gemfile, Gemfile.lock, vendor]
