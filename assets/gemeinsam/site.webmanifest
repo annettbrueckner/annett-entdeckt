@@ -1,0 +1,15 @@
+{
+  "name": "Annett entdeckt",
+  "short_name": "Annett entdeckt",
+  "description": "Der persönliche Reiseblog von Annett Brückner",
+  "lang": "de",
+  "start_url": "../../index.html",
+  "scope": "../../",
+  "display": "browser",
+  "background_color": "#011d1e",
+  "theme_color": "#011d1e",
+  "icons": [
+    { "src": "app-symbol-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "app-symbol-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
