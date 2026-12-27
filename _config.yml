@@ -5,6 +5,8 @@ url: https://annettentdeckt.de
 markdown: kramdown
 kramdown:
   input: Kramdown
+  # Sonst bekäme z. B. "Kontakt" im Impressum die Kennung und Gestaltung des Startseitenabschnitts
+  auto_ids: false
 # Erzeugt sitemap.xml und robots.txt, von GitHub Pages unterstützt
 plugins:
   - jekyll-sitemap
