@@ -25,6 +25,9 @@ body {
   overflow-wrap: anywhere;
 }
 img { display: block; width: 100%; height: auto; object-fit: cover; }
+/* Bilder liegen im Raster, als gäbe es die Hülle <picture> nicht */
+picture { display: contents; }
+source { display: none; }
 a { color: var(--accent); text-underline-offset: 5px; }
 a:hover { text-decoration: underline; }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
@@ -152,7 +155,7 @@ header.compact details[open] summary { border-color: var(--gold); }
 .intro div > p:first-child,
 .sea div > p:first-child,
 .trip-card .meta,
-.trip main > p > img + em {
+.trip main > p > :is(img, picture) + em {
   font: .72rem/1.5 Lato, "Helvetica Neue", Arial, sans-serif;
   letter-spacing: .12em;
   text-transform: uppercase;
@@ -185,8 +188,8 @@ section .section-text > p + p { margin-top: 1em; }
   background: var(--ink);
   color: var(--paper);
 }
-.intro > img, .intro::after { position: absolute; z-index: -2; inset: 0; }
-.intro > img { height: 76vw; object-position: 15% 30%; }
+.intro img, .intro::after { position: absolute; z-index: -2; inset: 0; }
+.intro img { height: 76vw; object-position: 15% 30%; }
 .intro::after {
   content: "";
   z-index: -1;
@@ -290,10 +293,10 @@ section .section-text > p + p { margin-top: 1em; }
   color: var(--paper);
 }
 .chapters a { padding: 10px 0; }
-.trip main > p:has(> img) { width: min(92%, 1060px); margin: 36px auto; }
-.trip main > p:has(> img + img) { display: grid; gap: 14px; }
-.trip main > p:has(> img + img) img { max-height: 65vh; }
-.trip main > p > img + em { display: block; margin-top: 12px; }
+.trip main > p:has(> :is(img, picture)) { width: min(92%, 1060px); margin: 36px auto; }
+.trip main > p:has(> :is(img, picture) + :is(img, picture)) { display: grid; gap: 14px; }
+.trip main > p:has(> :is(img, picture) + :is(img, picture)) img { max-height: 65vh; }
+.trip main > p > :is(img, picture) + em { display: block; margin-top: 12px; }
 
 /* ---------- Fließtext auf Reise- und Infoseiten ---------- */
 main > p, main > h1, main > h2 { width: min(88%, 720px); margin: 1em auto; }
@@ -346,12 +349,12 @@ footer img { width: 180px; margin: auto; }
   .section-head { grid-column: 1 / -1; }
   .section-head h2, #kontakt h2 { font-size: clamp(3.1rem, 4.7vw, 5.3rem); }
   .section-head p, #kontakt h2 + p { font-size: clamp(1.35rem, 1.9vw, 2rem); }
-  #ueber > img { grid-column: 2; grid-row: 2; }
+  #ueber img { grid-column: 2; grid-row: 2; }
   #ueber .section-text { grid-column: 1; grid-row: 2; }
   #kontakt { padding: 7vw 5%; }
 
-  .trip main > p:has(> img + img) { grid-template-columns: 2fr 3fr; }
-  .trip main > p:has(> img + img) img { height: clamp(340px, 40vw, 520px); }
+  .trip main > p:has(> :is(img, picture) + :is(img, picture)) { grid-template-columns: 2fr 3fr; }
+  .trip main > p:has(> :is(img, picture) + :is(img, picture)) img { height: clamp(340px, 40vw, 520px); }
 
   footer { gap: 32px; padding: 32px 6%; font-size: 1rem; }
   footer a:first-child { width: auto; margin: 0 auto 0 0; }
@@ -367,7 +370,7 @@ footer img { width: 180px; margin: auto; }
     font-size: 1.18rem;
     line-height: 1.6;
   }
-  .intro > img { height: 100%; object-position: 26% 35%; }
+  .intro img { height: 100%; object-position: 26% 35%; }
   .intro::after {
     background: linear-gradient(90deg, transparent 18%, rgba(var(--ink-rgb), .3) 36%, rgba(var(--ink-rgb), .82) 53%, rgba(var(--ink-rgb), .92) 90%);
   }
