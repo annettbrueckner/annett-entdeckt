@@ -12,8 +12,6 @@ hero_alt: Türkisblaues Wasser und dunkle Steine am Ufer von São Vicente
 title: Kapverden – über Lissabon nach Mindelo auf São Vicente
 description: Mein Reisetagebuch mit ersten Eindrücken aus Mindelo, Fotos von São Vicente und Tipps fürs kleine Gepäck.
 ---
-Reise 01
-
 # Kapverden
 
 ***
