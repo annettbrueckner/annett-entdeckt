@@ -7,6 +7,7 @@ teaser: Mit wenig Gepäck über Lissabon nach Mindelo. Warum ein Wasserkocher sc
 karte: assets/startseite/reisen-bucht-sao-vicente.jpg
 karte_klein: assets/startseite/reisen-bucht-sao-vicente-840.jpg
 karte_alt: Zur Kapverden-Reise – die Bucht auf São Vicente
+avif: true
 hero: assets/kapverden/hero-panorama-tuerkises-meer.jpg
 hero_alt: Türkisblaues Wasser und dunkle Steine am Ufer von São Vicente
 title: Kapverden – über Lissabon nach Mindelo auf São Vicente
