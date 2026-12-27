@@ -5,7 +5,10 @@ layout: default
 {% assign ueber = parts[2] | split: '</p>' %}
 {% assign reisen = site.pages | where: 'layout', 'trip' | sort: 'nummer' | reverse %}
 <section class="intro">
-  <img src="{{ '/assets/startseite/hero-annett-mit-helm.jpg' | relative_url }}" srcset="{{ '/assets/startseite/hero-annett-mit-helm-960.jpg' | relative_url }} 960w, {{ '/assets/startseite/hero-annett-mit-helm.jpg' | relative_url }} 1680w" sizes="(max-width: 800px) 135vw, 100vw" width="1680" height="946" fetchpriority="high" alt="Annett mit Helm und Rucksack in den Bergen von São Vicente">
+  <picture>
+    <source type="image/avif" srcset="{{ '/assets/startseite/hero-annett-mit-helm-700.avif' | relative_url }} 700w, {{ '/assets/startseite/hero-annett-mit-helm-1120.avif' | relative_url }} 1120w, {{ '/assets/startseite/hero-annett-mit-helm.avif' | relative_url }} 1680w" sizes="(max-width: 800px) 135vw, 100vw">
+    <img src="{{ '/assets/startseite/hero-annett-mit-helm.jpg' | relative_url }}" srcset="{{ '/assets/startseite/hero-annett-mit-helm-960.jpg' | relative_url }} 960w, {{ '/assets/startseite/hero-annett-mit-helm.jpg' | relative_url }} 1680w" sizes="(max-width: 800px) 135vw, 100vw" width="1680" height="946" fetchpriority="high" alt="Annett mit Helm und Rucksack in den Bergen von São Vicente">
+  </picture>
   <div>{{ parts[0] }}</div>
 </section>
 <section id="reisen" aria-labelledby="reisen-titel">
@@ -14,7 +17,10 @@ layout: default
     <ul role="list">
       {% for reise in reisen %}
       <li class="trip-card">
-        <a href="{{ reise.url | relative_url }}"><img loading="lazy" src="{{ reise.karte | relative_url }}"{% if reise.karte_klein %} srcset="{{ reise.karte_klein | relative_url }} 840w, {{ reise.karte | relative_url }} 1680w" sizes="(min-width: 720px) 42vw, 88vw"{% endif %} alt="{{ reise.karte_alt | escape }}"></a>
+        <a href="{{ reise.url | relative_url }}"><picture>
+          {% if reise.avif %}<source type="image/avif" srcset="{{ reise.karte | replace: '.jpg', '-700.avif' | relative_url }} 700w, {{ reise.karte | replace: '.jpg', '-1120.avif' | relative_url }} 1120w, {{ reise.karte | replace: '.jpg', '.avif' | relative_url }} 1680w" sizes="(min-width: 720px) 42vw, 88vw">{% endif %}
+          <img loading="lazy" src="{{ reise.karte | relative_url }}"{% if reise.karte_klein %} srcset="{{ reise.karte_klein | relative_url }} 840w, {{ reise.karte | relative_url }} 1680w" sizes="(min-width: 720px) 42vw, 88vw"{% endif %} alt="{{ reise.karte_alt | escape }}">
+        </picture></a>
         <div class="section-text">
           {% if reise.zeitraum %}<p class="meta">{{ reise.zeitraum }}</p>{% endif %}
           <h3>{{ reise.reiseziel }}</h3>
@@ -36,7 +42,10 @@ layout: default
 </section>
 <section id="ueber" class="split" aria-labelledby="ueber-titel">
   <div class="section-head">{{ ueber[0] }}</p></div>
-  <img loading="lazy" src="{{ '/assets/startseite/ueber-mich-selfie-am-strand.jpg' | relative_url }}" srcset="{{ '/assets/startseite/ueber-mich-selfie-am-strand-700.jpg' | relative_url }} 700w, {{ '/assets/startseite/ueber-mich-selfie-am-strand.jpg' | relative_url }} 1400w" sizes="(min-width: 720px) 42vw, 88vw" width="1400" height="1050" alt="Stephan und ich am Meer auf São Vicente">
+  <picture>
+    <source type="image/avif" srcset="{{ '/assets/startseite/ueber-mich-selfie-am-strand-700.avif' | relative_url }} 700w, {{ '/assets/startseite/ueber-mich-selfie-am-strand-1120.avif' | relative_url }} 1120w, {{ '/assets/startseite/ueber-mich-selfie-am-strand.avif' | relative_url }} 1400w" sizes="(min-width: 720px) 42vw, 88vw">
+    <img loading="lazy" src="{{ '/assets/startseite/ueber-mich-selfie-am-strand.jpg' | relative_url }}" srcset="{{ '/assets/startseite/ueber-mich-selfie-am-strand-700.jpg' | relative_url }} 700w, {{ '/assets/startseite/ueber-mich-selfie-am-strand.jpg' | relative_url }} 1400w" sizes="(min-width: 720px) 42vw, 88vw" width="1400" height="1050" alt="Stephan und ich am Meer auf São Vicente">
+  </picture>
   <div class="section-text">{{ parts[2] | remove_first: ueber[0] | remove_first: '</p>' }}</div>
 </section>
 <section id="kontakt" aria-labelledby="kontakt-titel">

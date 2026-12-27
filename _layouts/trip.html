@@ -3,8 +3,11 @@ layout: default
 ---
 {% assign parts = content | split: '<hr />' %}
 <section class="sea">
-  <img src="{{ page.hero | relative_url }}" fetchpriority="high" alt="{{ page.hero_alt | escape }}">
+  <picture>
+    {% if page.avif %}<source type="image/avif" srcset="{{ page.hero | replace: '.jpg', '-700.avif' | relative_url }} 700w, {{ page.hero | replace: '.jpg', '-1120.avif' | relative_url }} 1120w, {{ page.hero | replace: '.jpg', '.avif' | relative_url }} 1680w" sizes="(max-width: 530px) 530px, 100vw">{% endif %}
+    <img src="{{ page.hero | relative_url }}" fetchpriority="high" alt="{{ page.hero_alt | escape }}">
+  </picture>
   <div>{{ parts[0] }}</div>
 </section>
 <nav class="chapters" aria-label="Reisekapitel">{{ parts[1] }}</nav>
-{{ parts[2] | replace: '<img ', '<img loading="lazy" ' }}
+{% if page.avif %}{% assign bilder = parts[2] | split: '<img src="' %}{{ bilder[0] }}{% for bild in bilder offset:1 %}{% assign name = bild | split: '.jpg"' %}{% assign rest = bild | split: 'width="' %}{% assign breite = rest[1] | split: '"' %}<picture><source type="image/avif" srcset="{{ name[0] }}-700.avif 700w, {{ name[0] }}-1120.avif 1120w, {{ name[0] }}.avif {{ breite[0] }}w" sizes="(min-width: 1152px) 1060px, 92vw"><img loading="lazy" src="{{ bild | replace_first: '/>', '/></picture>' }}{% endfor %}{% else %}{{ parts[2] | replace: '<img ', '<img loading="lazy" ' }}{% endif %}
