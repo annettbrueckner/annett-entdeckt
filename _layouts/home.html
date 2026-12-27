@@ -16,7 +16,7 @@ layout: default
       <li class="trip-card">
         <a href="{{ reise.url | relative_url }}"><img loading="lazy" src="{{ reise.karte | relative_url }}"{% if reise.karte_klein %} srcset="{{ reise.karte_klein | relative_url }} 840w, {{ reise.karte | relative_url }} 1680w" sizes="(min-width: 720px) 42vw, 88vw"{% endif %} alt="{{ reise.karte_alt | escape }}"></a>
         <div class="section-text">
-          <p class="meta">Reise {{ reise.nummer }} {% if reise.zeitraum %}· {{ reise.zeitraum }}{% endif %}</p>
+          {% if reise.zeitraum %}<p class="meta">{{ reise.zeitraum }}</p>{% endif %}
           <h3>{{ reise.reiseziel }}</h3>
           <p>{{ reise.teaser }}</p>
           <p><a href="{{ reise.url | relative_url }}">Reisetagebuch lesen<span class="visually-hidden">: {{ reise.reiseziel }}</span> →</a></p>
