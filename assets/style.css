@@ -226,6 +226,7 @@ section .section-text > p + p { margin-top: 1em; }
 .trip-card { position: relative; }
 .trip-card h3 { margin: .35em 0; font-size: clamp(1.5rem, 6.4vw, 1.8rem); }
 .trip-card h3 + p { margin-top: 0; }
+.trip-card h3:first-child { margin-top: 0; }
 .trips[data-carousel] {
   /* Platz für den Fokusrahmen, den der Scrollbereich sonst abschneidet */
   margin: -6px;
@@ -277,6 +278,7 @@ section .section-text > p + p { margin-top: 1em; }
 .sea { background: var(--gold); }
 .sea img { height: clamp(215px, 35vw, 560px); }
 .sea div { padding: 28px 6% 14px; }
+.sea h1:first-child { margin-top: .15em; }
 .chapters p {
   display: flex;
   flex-wrap: wrap;
