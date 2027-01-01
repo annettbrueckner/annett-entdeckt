@@ -21,20 +21,24 @@ description: Mein Reisetagebuch auf den Kapverden – von Mindelo über São Ped
 
 ***
 
-## Zwischenstopp in Lissabon {#lissabon}
+## 21. Dezember – Lissabon, ein Wasserkocher und kulinarische Improvisation {#lissabon}
+
+Auf dem Weg auf die Kapverden machen Stephan und ich für eine Nacht in Lissabon Halt und checken im My Charm Lisbon ein. Viel Zeit bleibt uns diesmal nicht für die Stadt, denn am nächsten Morgen geht unser Flug bereits ganz früh weiter.
 
 Kannst du dir vorstellen, dass ich mich auf dem Weg auf die Kapverden erst mal damit beschäftige, wie lange ein Ei im Wasserkocher braucht? Ich vorher auch nicht. Aber da steht Stephan tatsächlich mit den Eiern am Wasserkocher. Und ich mache Fotos.
 
-Am nächsten Morgen geht unser Flug schon um 6.10 Uhr weiter nach São Vicente.
+Mit wenig Gepäck unterwegs zu sein, bedeutet eben auch, dass man ab und zu ein bisschen improvisieren muss. 😛
 
-## Ankommen in Mindelo {#mindelo}
+## 22. Dezember – Vom Flughafen nach Mindelo {#mindelo}
 
-Dann kommen wir in Mindelo an. Eine meiner ersten Fragen ist, wo wir hier schön frühstücken können. Die zweite hat mit Schildkröten zu tun. Müssen die eigentlich zwischendurch zum Luftholen auftauchen?
+Um 6.10 Uhr geht es von Lissabon weiter nach São Vicente. Wir landen auf der Insel und machen uns auf den Weg nach Mindelo.
+
+Kaum angekommen, bin ich schon auf der Suche nach einem schönen Frühstückscafé. Das finde ich in Mindelo gar nicht so einfach. Und schon beschäftigt mich noch eine ganz andere Frage: Müssen Meeresschildkröten eigentlich zwischendurch zum Luftholen auftauchen?
 
 ![Palme vor einem violetten Haus mit gelben Fensterläden](assets/kapverden/mindelo-violettes-haus.jpg){: width="1260" height="1680"}
 ![Farbenfrohes Wandbild mit Menschen beim Schleifen, Nähen und Korbflechten](assets/kapverden/mindelo-wandbild-handwerk.jpg){: width="1680" height="946"}
 
-Und dann ist da noch die Waschmaschine. Nach zwanzig Minuten hört sie einfach auf. Ich drücke noch mal auf Start. Die Wäsche ist immer noch klatschnass. So viel zum Thema „Wir nehmen einfach weniger mit und waschen zwischendurch mal eben.“
+Ach ja, die Waschmaschine: Nach zwanzig Minuten hört sie einfach auf, und auch nach einem weiteren Start ist die Wäsche noch klatschnass. So viel zum Thema „Wir nehmen einfach weniger mit und waschen zwischendurch mal eben.“
 
 ## 23. Dezember – Mit Meeresschildkröten in São Pedro
 
@@ -83,6 +87,9 @@ Wir fragen zwei Frauen am Straßenrand. Sie zeigen uns einen winzigen Mini-Merca
 Gefrorener Saft in einer Plastiktüte. *Freshinha* nennen es die Einheimischen. Herrlich süß, eiskalt und in diesem Moment wirklich das Beste, was ich mir vorstellen kann.
 
 Manchmal braucht es auf Reisen gar nicht viel, um glücklich zu sein.
+
+![Stephan und ich mit unseren gelben Freshinhas vor einem gemalten Porträt auf Santo Antão](assets/kapverden/annett-stephan-freshinha.jpg){: width="1680" height="946"}
+*Unsere herrliche Abkühlung am 27. Dezember.*
 
 ### Was mich auf Santo Antão beschäftigt
 
